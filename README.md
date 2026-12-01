@@ -36,3 +36,7 @@ python main.py
 - separar a interface da camada de dados;
 - validar telefone, nome e demais campos;
 - adicionar testes e mensagens de erro para o usuário.
+
+## Contribuição
+
+Consulte [`CONTRIBUTING.md`](CONTRIBUTING.md) para o padrão de commits e orientações de contribuição.
