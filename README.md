@@ -1,4 +1,4 @@
-# Cadastro com interface em Python
+# Sistema de Cadastro Desktop em Python
 
 Aplicação desktop simples para praticar a criação de uma tela de cadastro de clientes usando Python e Tkinter.
 
