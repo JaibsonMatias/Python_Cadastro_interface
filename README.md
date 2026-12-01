@@ -1,4 +1,5 @@
 # Sistema de Cadastro Desktop em Python
+[![Quality](https://github.com/JaibsonMatias/Python_Cadastro_interface/actions/workflows/quality.yml/badge.svg)](https://github.com/JaibsonMatias/Python_Cadastro_interface/actions/workflows/quality.yml)
 
 Aplicação desktop simples para praticar a criação de uma tela de cadastro de clientes usando Python e Tkinter.
 
